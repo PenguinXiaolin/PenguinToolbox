@@ -15,3 +15,11 @@
 存档位置：%APPDATA%\企鹅工具箱\profile.txt
 
 ~~单行损坏只会被跳过，不会让程序崩溃，因为我早会料到你们会乱搞存档。~~
+
+文件：
+PenguinToolbox.cpp - 主要源文件
+README.md - 本文件
+beta.exe - 测试用的已编译文件
+build.bat - 用于启动build.ps1
+build.ps1 - 构建脚本（手动编译，需手动调整g++位置）
+profile.txt - 测试存档
