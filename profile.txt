@@ -1,0 +1,6 @@
+lucky=917878
+title=0
+owned=0
+fed=0
+theme=0
+sign=2026-12-19
